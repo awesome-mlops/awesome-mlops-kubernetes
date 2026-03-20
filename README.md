@@ -3,6 +3,7 @@
 A curated list of awesome open source tools and commercial products that will help you train, deploy, monitor, version, scale, and secure your production machine learning on kubernetes 🚀
 
  * [Bodywork](https://bodywork.readthedocs.io/en/latest/): Deploys machine learning projects developed in Python, to Kubernetes.
+ * [Jupyter Notebook Validator Operator](https://github.com/tosin2013/jupyter-notebook-validator-operator): Kubernetes operator for validating Jupyter notebooks in MLOps workflows (Papermill, golden notebooks, model validation); [OperatorHub](https://operatorhub.io/operator/jupyter-notebook-validator-operator).
  * [Katib](https://github.com/kubeflow/katib): Kubernetes-based system for hyperparameter tuning and neural architecture search.
  * [Kubeflow](https://github.com/kubeflow/kubeflow): A machine learning toolkit for Kubernetes.
  * [Kserve](https://github.com/kserve/kserve): Serverless Inferencing on Kubernetes.
