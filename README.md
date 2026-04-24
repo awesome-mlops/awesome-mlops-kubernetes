@@ -11,3 +11,4 @@ A curated list of awesome open source tools and commercial products that will he
  * [Polyaxon](https://github.com/polyaxon/polyaxon): A cloud native platform for reproducible and scalable machine learning and deep learning on kubernetes.
  * [Seldon Core](https://github.com/SeldonIO/seldon-core): Open source platform for deploying and monitoring machine learning models in kubernetes.
  * [Training Operator](https://github.com/kubeflow/training-operator): Training operators on Kubernetes.
+* [KubeStellar Console](https://github.com/kubestellar/console) - Multi-cluster Kubernetes dashboard with AI-powered operations, real-time observability, and CNCF project integrations across edge and cloud clusters.
