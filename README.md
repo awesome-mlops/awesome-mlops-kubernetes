@@ -3,6 +3,7 @@
 A curated list of awesome open source tools and commercial products that will help you train, deploy, monitor, version, scale, and secure your production machine learning on kubernetes 🚀
 
  * [Bodywork](https://bodywork.readthedocs.io/en/latest/): Deploys machine learning projects developed in Python, to Kubernetes.
+ * [FRAKMA](https://github.com/warble-tech/warble-oss): GitOps-native, self-hosted MLOps platform on Kubernetes; bundles OpenFaaS, Ray, Argo CD, KServe, MLflow and Airflow under a single CRD.
  * [Katib](https://github.com/kubeflow/katib): Kubernetes-based system for hyperparameter tuning and neural architecture search.
  * [Kubeflow](https://github.com/kubeflow/kubeflow): A machine learning toolkit for Kubernetes.
  * [Kserve](https://github.com/kserve/kserve): Serverless Inferencing on Kubernetes.
